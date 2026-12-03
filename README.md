@@ -13,6 +13,9 @@ etc.
 3. Move them to `(wows)/bin/(latest_number)/res_mods/`. So the path will look like `res_mods/PnFModsLoader.py`, etc.
 4. Done!
 
+> [!IMPORTANT]
+> Updating from an older version? Delete `res_mods/gui/unbound2/PnFMods/AdvancedShipStatusPanel.unbound` first. The file moved to `gui/unbound2/@ttaro/advanced_ship_status_panel.unbound`, and the old one left in place can break the mod.
+
 # Requirements
 You must install the following in order to use the mod.
 - [TTaro Mod Config](../../../TTaroModUtils)
